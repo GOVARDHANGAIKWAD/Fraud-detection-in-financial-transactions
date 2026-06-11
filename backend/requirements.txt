@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+websockets
+pydantic
+python-dotenv
+scikit-learn
+joblib
+pandas
+numpy
+psycopg2-binary
+redis

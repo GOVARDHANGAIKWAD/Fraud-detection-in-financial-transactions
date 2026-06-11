@@ -1,0 +1,26 @@
+{
+    "DecisionTree": {
+        "Accuracy": 99.83,
+        "Precision": 97.93,
+        "Recall": 97.87,
+        "F1-Score": 97.9,
+        "ROC-AUC": 98.89,
+        "latency": 0.87
+    },
+    "RandomForest": {
+        "Accuracy": 99.84,
+        "Precision": 97.7,
+        "Recall": 98.3,
+        "F1-Score": 98.0,
+        "ROC-AUC": 99.77,
+        "latency": 22.63
+    },
+    "LogisticRegression": {
+        "Accuracy": 98.31,
+        "Precision": 91.89,
+        "Recall": 62.75,
+        "F1-Score": 74.58,
+        "ROC-AUC": 97.25,
+        "latency": 0.62
+    }
+}

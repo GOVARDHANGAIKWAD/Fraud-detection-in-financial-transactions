@@ -1,0 +1,37 @@
+# Large data files
+vis/PS_20174392719_1491204439457_log.csv
+
+# Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.toast
+.lucid
+.cache/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environments
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Submodules/nested directories (if any)
+Fraud-detection-in-financial-transactions/
